@@ -18,7 +18,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=AtifRameez1&label=Profile%20views&color=0e75b6&style=flat" alt="AtifRameez1" /> </p>
 
 - 💡 **Passion:** Developing intelligent systems using Machine Learning, Deep Learning, and Computer Vision.
-- 🎓 **Education:** Pursuing BS in Artificial Intelligence at **FAST-NUCES Karachi Campus**.
+- 🎓 **Education:** Pursuing BS in Software Engineering at **Sukkur IBA Main Campus**.
 - 🔎 **Expertise:** Data Preprocessing, Model Optimization, Neural Networks, and Predictive Analytics.
 - 🌍 **Current Goal:** Building scalable AI solutions and contributing to open-source projects.
 
@@ -42,6 +42,8 @@
     <td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40"/><br/>Scikit-learn</td>
     <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/><br/>Pandas</td>
     <td align="center"><img src="https://numpy.org/images/logo.svg" width="40"/><br/>NumPy</td>
+    <td align="center"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40" height="40"/><br/>OpenCV</td>
+    <td align="center"><img src="https://www.vectorlogo.zone/logos/nltk/nltk-icon.svg" width="40" height="40"/><br/>NLTK</td>
   </tr>
 </table>
 
@@ -55,15 +57,6 @@
   </tr>
 </table>
 
----
-</--
-### GitHub Activity
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=AtifRameez1&show_icons=true&locale=en&layout=compact&theme=dark" alt="Top Langs" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AtifRameez1&theme=dark" alt="Streak Stats" />
-</p>
-
--->
 
 ### Academic Background
 * **B.S. in Software Engineering** – Sukkur IBA University, Sukkur (Expected 2027)
