@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AtifRameez1/AtifRameez1/main/banner.jpg" width="100%" alt="Atif Rameez Banner" />
+  <img src="banner.png" width="100%" alt="Atif Rameez Banner" />
 </div>
 
 <h1 align="center">Greetings👋, I'm Atif Rameez</h1>
@@ -56,16 +56,16 @@
 </table>
 
 ---
-
+</--
 ### GitHub Activity
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AtifRameez1&show_icons=true&locale=en&layout=compact&theme=dark" alt="Top Langs" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AtifRameez1&theme=dark" alt="Streak Stats" />
 </p>
 
----
+-->
 
 ### Academic Background
-* **B.S. in Artificial Intelligence** – FAST National University, Karachi (Expected 2026)
-* **Intermediate (Pre-Engineering)** – Sindh Board
-* **Matriculation (Computer Science)** – Sindh Board
+* **B.S. in Software Engineering** – Sukkur IBA University, Sukkur (Expected 2027)
+* **Intermediate (Pre-Engineering)** – Aga Khan University Examination Board (AKU-EB) | Karachi
+* **Matriculation (Science)** – Aga Khan University Examination Board (AKU-EB) | Karachi
