@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.png" width="100%" alt="Atif Rameez Banner" />
+  <img src="Banner2.png" width="100%" alt="Atif Rameez Banner" />
 </div>
 
 <h1 align="center">Greetings👋, I'm Atif Rameez</h1>
